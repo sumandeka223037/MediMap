@@ -1,0 +1,135 @@
+Gender,Symptoms,Causes,Disease,Medicine
+Male,Fever,Viral Infection,Common Cold,Ibuprofen
+Male,Cough,Viral Infection,Common Cold,Ibuprofen
+Female,Headache,Stress,Migraine,Sumatriptan
+Female,Fatigue,Stress,Migraine,Sumatriptan
+Male,Shortness of breath,Pollution,Asthma,Albuterol Inhaler
+Female,Nausea,Food Poisoning,Gastroenteritis,Oral Rehydration
+Female,Vomiting,Food Poisoning,Gastroenteritis,Oral Rehydration
+Male,Sore Throat,Bacterial Infection,Strep Throat,Penicillin
+Female,Joint Pain,Rheumatoid Arthritis,Arthritis,NSAIDs
+Male,Chest Pain,High Blood Pressure,Hypertension,Amlodipine
+Female,Itching,Allergies,Allergic Reaction,Antihistamine
+Male,Abdominal Pain,Poor Diet,Indigestion,Antacids
+Female,Fatigue,Depression,Major Depressive,Sertraline
+Male,Fever,Viral Infection,Influenza,Acetaminophen
+Female,Cough,Cold Weather,Common Cold,Honey
+Male,Nausea,Motion Sickness,Motion Sickness,Dimenhydrinate
+Female,Shortness of breath,Smoking,Chronic Bronchitis,Inhalers
+Male,Headache,Migraine Triggers,Migraine,Beta-blockers
+Female,Stomach Pain,Spicy Food,Gastritis,Antacids
+Male,Joint Pain,Autoimmune Response,Rheumatoid Arthritis,NSAIDs
+Female,Sore Throat,Viral Infection,Tonsillitis,Fluids
+Male,Back Pain,Herniated,Disciatica,Pain Relievers
+Female,Nausea,Pregnancy,Morning Sickness,Vitamin B6
+Male,Fatigue,Anemia,Iron Deficiency,Iron Supplements
+Female,Anxiety,Stress,Panic Disorder,Cognitive Therapy
+Male,Shortness of breath,Obesity,Sleep Apnea,CPAP Machine
+Female,Skin Rash,Allergies,Dermatitis,Topical Steroids
+Male,Cough,Viral Infection,Respiratory infection,Antivirals
+Female,Joint Pain,Osteoarthritis,Arthritis,Pain Relievers
+Male,Dizziness,Dehydration,Heat Exhaustion,Hydration
+Female,Headache,Tension,Tension Headache,NSAIDs
+Male,Bloating ,overeating           ,Indigestion,Antacids
+Female,Nausea,Menstrual Cycle,Menstrual Cramps,Pain Relievers
+Male,Chest Pain,Heart Disease,Coronary ArteryDisease,Nitroglycerin
+Female,Difficulty breathing,Hypothyroidism,Thyroid Disorder,Levothyroxine
+Male,Chills,Infection,Pneumonia,Antibiotics
+Female,Cough,COVID-19 Exposure,COVID-19,"Isolation, Fluids"
+Female,Itching,Allergies,Allergic Reaction,Antihistamine
+Male,Muscle Pain,Overexertion,Muscle Strain,Pain Relievers
+Female,Nausea,Food Poisoning,Gastroenteritis,Oral Rehydration
+Male,Headache,Eye Strain,Vision Fatigue,Eye Exercises
+Male,Diarrhea,Food Poisoning,Gastroenteritis,Fluids
+Female,Back Pain,Sciatica,Herniated Disc,Pain Relievers
+Male,Fever,Viral Infection,Tonsillitis,Fluids
+Female,Fatigue,Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,Rest
+Female,Anxiety,Stress,Anxiety Disorder,Medication
+Male,Chest Pain,Physical Exertion,Muscle Overuse,Stretching
+Female,Swelling,Rheumatoid Arthritis,Arthritis,NSAIDs
+Male,Dizziness,Motion Sickness,Motion Sickness,Dimenhydrinate
+Male,Fever,Viral Infection,Common Cold,Ibuprofen
+Female,Headache,Stress,Migraine,Sumatriptan
+Male,Shortness of breath,Pollution,Asthma,Albuterol Inhaler
+Female,Nausea,Food Poisoning,Gastroenteritis,Oral Rehydration
+Male,Sore Throat,Bacterial Infection,Strep Throat,Penicillin
+Female,Joint Pain,Rheumatoid Arthriti,Arthritis,NSAIDs
+Male,Dizziness,High Blood Pressure,Hypertension,Amlodipine
+Female,Itching,Allergies,Allergic Reaction,Antihistamine
+Male,Bloating,Poor Diet,Indigestion,Antacids
+Female,Fatigue,Depression,Major Depressive Disorder,Sertraline
+Male,Chest Pain,Physical Exertion,Muscle Overuse,Stretching
+Female,Joint Pain,Rheumatoid Arthritis,Arthritis,NSAIDs
+Male,Nausea,Motion Sickness,Motion Sickness,Dimenhydrinate
+Female,Fatigue,Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,Lifestyle
+Male,Chills,Infection,Pneumonia,Antibiotics
+Female,Cough,h  COVID-19 Exposure,COVID-19,Isolation
+Female,Itching,Allergies,Allergic Reaction,Antihistamine
+Male,Muscle Pain,Overexertion,Muscle Strain,Pain Relievers
+Female,Nausea,Food Poisoning,Gastroenteritis,Oral Rehydration
+Male,Headache,Eye Strain,Vision Fatigue,Eye Exercises
+Male,Stomach Pain,Food Poisoning,Gastroenteritis,Bland Diet
+Female,Numbness,Sciatica,Herniated Disc,Pain Relievers
+Male,Sore Throat,Viral Infection,Tonsillitis,Fluids
+Female,Weakness,Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,Lifestyle
+Female,Anxiety,Stress,Anxiety Disorder, Therapy
+Male,Chest Pain,Physical Exertion,Muscle Overuse,"Rest, Stretching"
+Female,Joint Pain,Rheumatoid Arthritis,Arthritis,NSAIDs
+Male,Nausea,Motion Sickness,Motion Sickness,Dimenhydrinate
+Female,Fatigue,Chronic Fatigue Syndrome,Chronic Fatigue,Lifestyle
+Male,Fever,Infection,Pneumonia,Antibiotics
+Female,Cough,COVID-19 Exposure,COVID-19,Isolation
+Female,Itching,Allergies,Allergic Reaction,Antihistamine
+Male,Muscle Pain,Overexertion,Muscle Strain,Pain Relievers
+Female,Nausea,Food Poisoning,Gastroenteritis,Oral Rehydration
+Male,Headache,Eye Strain,Vision Fatigue,Eye Exercises
+Male,Diarrhea,Food Poisoning,Gastroenteritis,Fluids
+Female,Numbness,Sciatica,Herniated Disc,Pain Relievers
+Male,Sore Throat,Viral Infection,Tonsillitis,Fluids
+Female,Fatigue,Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,"Rest, Lifestyle"
+Female,Anxiety,Stress,Anxiety Disorder,Therapy
+Male,Shortness of breath,Physical Exertion,Muscle Overuse,Stretching
+Female,Swelling,Rheumatoid Arthritis, Arthritis,NSAIDs
+Male,Dizziness,Motion Sickness,Motion Sickness,Dimenhydrinate
+Female,Fatigue,Chronic Fatigue Syndrome,Chronic Fatigue Syndrome,Lifestyle
+Female,Abdominal Pain,Overeating,Indigestion,Antacids
+Male,Fatigue,Anemia,Iron Deficiency,Iron Supplements
+Female, Anxiety,Stress,Panic Disorder,Cognitive Therapy
+Male,Shortness of breath,Obesity,Sleep Apnea,CPAP Machine
+Female, Skin Rash,Allergies,Dermatitis,Topical Steroids
+Male,"Cough, Fever",Viral Infection,RespiratoryInfection,Antivirals
+Female,Joint Pain,Osteoarthritis,Arthritis,Pain Relievers
+Male,Dizziness,Dehydration,Heat Exhaustion,Hydration
+Female,Headache,Tension,Tension Headache,NSAIDs
+Male,Bloating,Overeating,Indigestion,Antacids
+Female,Cramps,Menstrual Cycle,Menstrual Cramps,Pain Relievers
+Male,Shortness of breath,Heart Disease,Coronary Artery,Nitroglycerin
+Female,Fatigue,Hypothyroidism,Thyroid Disorder, Levothyroxine
+Male,Chills,Infection,Pneumonia,Antibiotics
+Femal,Cough,COVID-19 Exposure,COVID-19,Fluids
+Femal,Redness,Allergies,Allergic Reaction, Antihistamine
+Male,Muscle Pain,Overexertion,Muscle Strain,Pain Relievers
+Femal,Vomiting,Food Poisoning,Gastroenteritis, Oral Rehydration
+Female,Joint Pain,Rheumatoid Arthritis,Arthritis,NSAIDs
+Male,Nausea,Motion Sickness,Motion Sickness,Dimenhydrinate
+Female,Fatigue,Chronic FatigueSyndrome,Chronic Fatigue Syndrome,Lifestyle
+Male,Chills,Infection,Pneumonia,Antibiotics
+Female,Sore Throat,Bacterial Infection ,Strep Throat     ,Penicillin
+Male,Fatigue,Anemia              ,Iron Deficiency ,Iron Supplements
+Female,Rapid Heartbeat,Stress              ,Panic Disorder  ,Cognitive Therapy
+Male,Shortness of breath,Obesity             ,Sleep Apnea     ,CPAP Machine
+Female,Skin Rash,Allergies           ,Dermatitis      ,Topical Steroids
+Male,Cough,Viral Infection     ,Respiratory     AntiInfection,virals
+Female,Joint Pain,Rheumatoid Arthritis ,Arthritis     ,  NSAIDs
+Male,Dizziness,Dehydration         ,Heat Exhaustion,Hydration
+Female,Headache,Tension             ,Tension Headache Rel,NSAIDs
+Male,Abdominal Pain,Overeating          ,Indigestion     ,Antacids
+Female,Cramps,Menstrual Cycle    ,Menstrual Cramps ,n Relievers
+Male,Chest Pain,Heart Disease       ,Coronary Artery Disease   ,Nitroglycerin
+Female,Fatigue,Hypothyroidism      ,Disease         , Levothyroxine
+Male,Fever,Infection           ,Pheumonia      , Antibiotics
+Female,Shortness of breath,COVID-19 Exposure   ,COVID-19      ,Isolation
+Male,Itching,Allergies           ,Allergic Reaction An,tihistamine
+Female,Muscle Pain,Overexertion        ,Muscle Strain  ,Pain Relievers
+Male,Nausea,Food Poisoning  ,Muscle Strain  ,Rehydration
+Female,Headache,Eye Strain          ,Muscle Strain  ,Eye Exercises
